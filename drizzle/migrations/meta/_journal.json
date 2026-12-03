@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1796277940117,
+      "tag": "0000_studyflow_workspace",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1796278204414,
+      "tag": "0001_atomic_subject_deletion",
+      "breakpoints": true
+    }
+  ]
+}

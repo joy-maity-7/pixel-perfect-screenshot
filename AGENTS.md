@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep STUDYFLOW feature views in reusable study components, with one named protected route per view; this preserves navigation and shared state.
+- Fetch private workspace data with user-scoped React Query loaders and the generated browser client under the client-only authenticated gate; database RLS owns access control.
+- Persist timer deadlines in the database and finalize sessions with a row-locked database function; this prevents clock drift and duplicate completion across tabs.
